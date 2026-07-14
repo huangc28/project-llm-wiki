@@ -5,41 +5,14 @@ description: Answer questions by synthesizing knowledge from the Obsidian vault 
 
 # vault-query
 
-Answer a question by synthesizing knowledge from the vault wiki.
+Thin alias for the `vault-query` mode in `vault-llm-wiki`.
 
-## Trigger
+When invoked:
 
-User says:
-- `"What do I know about X?"`
-- `"Synthesize my notes on Y"`
-- `"What have I learned about Z?"`
-- `"Connect X and Y"` — explicitly find or create bridges between two seemingly unrelated concepts
+1. Read the `vault-llm-wiki` skill in the same skill root.
+2. Read the vault's `index.md` first, then read the relevant pages, following wikilinks as needed for deeper context.
+3. Synthesize with inline `[[wikilink]]` citations — lead with the direct answer, use mind-map structure (headers, bullets) not long prose, and surface contradictions or gaps.
+4. If the index has no match, fall back to a broad vault search before concluding there is no coverage.
+5. Offer to file a valuable synthesis that is not yet in the vault as a new note.
 
-## Protocol
-
-1. **Read `index.md`** — scan for sections and pages relevant to the question
-2. **Read relevant pages** — follow wikilinks as needed for deeper context
-3. **Synthesize** — write a structured answer using inline wikilink citations `[[page-name]]`
-   - Lead with the direct answer
-   - Use mind-map structure (headers, bullets) not long prose
-   - Surface contradictions or gaps if found
-4. **Offer to file** — if the synthesis reveals a valuable insight not yet in the wiki, offer to create a new concept note
-5. **If index has no matches:** fall back to a broad vault search before concluding no coverage
-6. **Append to `log.md`**:
-   ```
-   ## [YYYY-MM-DD] query | <question summary>
-   Pages consulted: [[page1]], [[page2]], ...
-   Key insight: one-line synthesis
-   ```
-
-## Quality Check
-
-- Answer cites specific vault pages with `[[wikilinks]]`
-- No fabricated facts — only what is in the vault
-- If the vault has no coverage: say so clearly and suggest an ingest
-
-## Related
-
-- [[CLAUDE.md]] — vault schema
-- [[index.md]] — always read first
-- [[log.md]] — append after every query
+Append a concise query entry to the vault's `log.md`. Never fabricate facts beyond what the vault contains, and never store full chat transcripts.
