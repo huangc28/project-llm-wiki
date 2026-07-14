@@ -127,8 +127,8 @@ Reindex mode:
 - `index.md` — Catalog of wiki pages; read this first on every query
 - `log.md` — Append-only operation log; append after every ingest/query/lint
 - `AI Note-Taking Principles.md` — Note style guide
-- `projects/vault-llm-wiki/overview.md` — Architecture and rationale for this wiki system
-- `projects/vault-llm-wiki/usage.md` — Trigger phrases and day-to-day workflow
+
+The `vault-ingest`, `vault-query`, and `vault-lint` skills (backed by the global `vault-llm-wiki` core) drive ingest, synthesis, and health checks — they are not copied into the vault.
 
 ---
 

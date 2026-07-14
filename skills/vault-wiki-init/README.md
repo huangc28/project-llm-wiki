@@ -1,8 +1,8 @@
 # vault-wiki-init
 
-`vault-wiki-init` bootstraps the current compounding LLM wiki architecture into an Obsidian vault.
+`vault-wiki-init` bootstraps the compounding LLM wiki architecture into an Obsidian vault. It is the init procedure for the `vault-llm-wiki` core.
 
-It creates the agent entrypoint, vault schema, note-taking guide, wiki-system project notes, companion skills, an initial `index.md`, and an append-only `log.md`. It also protects any existing target files by asking to back them up as `.bak` before writing.
+It builds the vault skeleton with the helper (`project-wiki init --profile vault`), installs the control files from the core's single-source templates (`vault-llm-wiki/assets/templates/vault/`), and verifies the global vault skills are present. It protects any existing target files by asking to back them up as `.bak` before writing.
 
 ## Trigger
 
@@ -13,17 +13,15 @@ Use this exact phrase:
 ## What it creates
 
 - `AGENTS.md` so Codex-class agents know to read `CLAUDE.md`
-- `CLAUDE.md` for vault-wide operating rules
+- `CLAUDE.md` for vault-wide operating rules and schema
 - `AI Note-Taking Principles.md` for note-writing rules
-- `projects/vault-llm-wiki/overview.md` for the architecture and rationale
-- `projects/vault-llm-wiki/usage.md` for trigger phrases and daily workflow
 - `index.md` as the orientation map for vault queries
 - `log.md` as the append-only history of bootstrap, ingest, query, lint, and reindex operations
-- `skills/vault-ingest/SKILL.md`
-- `skills/vault-query/SKILL.md`
-- `skills/vault-lint/SKILL.md`
+- the content directories: `raw/`, `projects/`, `daily_notes/`, `Ideas/`, `skills/`
 
-## Companion skills
+It does **not** write vault-local copies of the maintenance skills. `vault-ingest`, `vault-query`, and `vault-lint` are globally installed skills backed by the `vault-llm-wiki` core; the bootstrap verifies they are present instead of re-inlining drift-prone copies.
+
+## Companion skills (global)
 
 - `vault-ingest`: updates existing notes first, supports `Silent ingest`, `Careful ingest`, `Ingest batch`, daily digest generation, entity pages, and source summary pages
 - `vault-query`: answers questions from vault knowledge with `[[wikilink]]` citations and broad-search fallback
@@ -40,18 +38,9 @@ your-vault/
 ├── log.md
 ├── raw/
 ├── projects/
-│   └── vault-llm-wiki/
-│       ├── overview.md
-│       └── usage.md
 ├── daily_notes/
 ├── Ideas/
 └── skills/
-    ├── vault-ingest/
-    │   └── SKILL.md
-    ├── vault-query/
-    │   └── SKILL.md
-    └── vault-lint/
-        └── SKILL.md
 ```
 
 After setup, Claude Code or Codex can:

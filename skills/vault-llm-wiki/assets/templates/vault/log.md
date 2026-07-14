@@ -15,9 +15,9 @@ Files created:
 Directories created:
 <CREATED_DIRECTORY_BULLETS>
 
-Skills installed:
-- `skills/vault-ingest/SKILL.md`
-- `skills/vault-query/SKILL.md`
-- `skills/vault-lint/SKILL.md`
+Global skills verified:
+- `vault-ingest`
+- `vault-query`
+- `vault-lint`
 
 Notes indexed: <TOTAL_PAGES>
