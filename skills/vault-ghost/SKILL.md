@@ -1,6 +1,7 @@
 ---
 name: vault-ghost
 description: Answer a question or draft a response the way the user would, based on their writing style, opinions, and thinking patterns in the Obsidian vault. Use when the user wants to know "what would I think about X" or wants a draft that sounds like them.
+disable-model-invocation: true
 ---
 
 # Vault Ghost

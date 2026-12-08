@@ -1,6 +1,7 @@
 ---
 name: vault-challenge
 description: Pressure-test the user's current beliefs, plans, or assumptions using evidence from their own vault. Use when the user wants to stress-test an idea or decision before committing.
+disable-model-invocation: true
 ---
 
 # Vault Challenge

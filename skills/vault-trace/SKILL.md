@@ -1,6 +1,7 @@
 ---
 name: vault-trace
 description: Trace how an idea, topic, or decision has evolved over time across the Obsidian vault. Use when the user wants to see how their thinking on a subject has changed.
+disable-model-invocation: true
 ---
 
 # Vault Trace

@@ -1,6 +1,7 @@
 ---
 name: vault-ideas
 description: Surface actionable ideas, projects, or opportunities from patterns in the Obsidian vault. Use when the user wants to generate ideas grounded in their own knowledge and interests.
+disable-model-invocation: true
 ---
 
 # Vault Ideas

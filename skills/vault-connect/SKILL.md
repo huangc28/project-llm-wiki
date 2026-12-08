@@ -1,6 +1,7 @@
 ---
 name: vault-connect
 description: Bridge two seemingly unrelated domains or topics from the Obsidian vault. Surfaces unexpected connections between areas of the user's knowledge and life.
+disable-model-invocation: true
 ---
 
 # Vault Connect

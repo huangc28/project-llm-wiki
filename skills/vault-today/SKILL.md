@@ -1,6 +1,7 @@
 ---
 name: vault-today
 description: Create a daily plan by pulling together today's context from the Obsidian vault — recent notes, open todos, and ongoing projects. Use at the start of the day.
+disable-model-invocation: true
 ---
 
 # Vault Today

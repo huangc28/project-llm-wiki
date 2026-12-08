@@ -1,6 +1,7 @@
 ---
 name: vault-query
 description: Answer questions by synthesizing knowledge from the Obsidian vault wiki. Use when the user asks what they know about a topic, wants a synthesis, or wants connections across notes.
+disable-model-invocation: true
 ---
 
 # vault-query

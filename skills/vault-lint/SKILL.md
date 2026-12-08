@@ -1,6 +1,7 @@
 ---
 name: vault-lint
 description: Health check the Obsidian vault wiki. Use when the user wants a vault lint, structural health check, semantic contradiction scan, or vault hygiene report.
+disable-model-invocation: true
 ---
 
 # vault-lint

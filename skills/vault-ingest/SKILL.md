@@ -1,6 +1,7 @@
 ---
 name: vault-ingest
 description: Ingest a raw source into the Obsidian vault wiki. Use when the user wants to ingest or process a bookmark, URL, file, or source into existing vault notes with compounding updates.
+disable-model-invocation: true
 ---
 
 # vault-ingest
